@@ -1,0 +1,21 @@
+.heading_spans{
+    font-size: 50px;
+}
+#population_span{
+    color: blue;
+}
+#graph_span{
+    color: red;
+}
+.headings{
+    width: 100px;
+}
+#India_heading{
+    border-right:1000px solid red;
+}
+#China_heading{
+    border-right: 800px solid orange;
+}
+#USA_heading{
+    border-right: 500px solid green;
+}

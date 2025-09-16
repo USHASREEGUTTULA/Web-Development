@@ -1,0 +1,38 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#indian_flag{
+    width: 100%;
+    /* for each color 100px height  */
+    height: 300px;
+}
+
+.indian_flag_containers{
+    width: 100%;
+    /* each container height should be 100px of parent division height */
+    height: 100px;
+}
+
+#orange{
+    background-color: orange;
+}
+#white{
+    background-color: white;
+}
+#green{
+    background-color: green;
+}
+
+#ashoka_chakra{
+    /* it should be present inside white division whose height is 100px so it should be given width 100px */
+    width: 100px;
+
+    /* for ashoka chakra transform should be visible so give transition */
+    transition: transform 10s linear;
+}
+/* decendent selectors we have to use  space */
+#indian_flag:hover #ashoka_chakra{
+    transform: rotateZ(360deg);
+}

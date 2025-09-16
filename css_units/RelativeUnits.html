@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RelativeUnits</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        /* percentage will work for parent and child */
+        #parent{
+            width: 100%;
+            height: 650px;
+            background-color: gray;
+        }
+
+        #child{
+            width: 50%;
+            height: 50%;
+            background-color: red;
+        }
+
+        #parent1{
+            width: 100vw;
+            height: 100vh;
+            background-color: cadetblue;
+        }
+
+        #child2{
+            width: 50vw;
+            height: 50vh;
+            background-color: yellow;
+        }
+        /* even though grand child immediate parent is child 2 it will not work on child parent rather it just have device responsiveness */
+        #grand_child{
+            width: 50vw;
+            height: 50vh;
+            background-color: blue;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- percentage division -->
+    <div id="parent">
+        <div id="child"></div>
+    </div>
+
+
+    <!-- ViewPort division -->
+    <div id="parent1">
+        <div id="child2">
+            <div id="grand_child"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

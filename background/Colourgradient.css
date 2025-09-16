@@ -1,0 +1,23 @@
+.containers{
+    width: 100px;
+    height: 100px;
+}
+/* by default the direction of linear gradient is to bottom that means it starts from top and go to bottom  */
+/* we have 8 directions -to top,to bottom,to left,to right,to top left,to top right,to bottom left,to bottom right */
+/* We can also adjust which colour should be majorityly present in the division by specifing with 50 percent 60 percent ,etc  */
+#linear_gradient_container{
+background-image: linear-gradient(to bottom right,orange 50%,white,green);
+}
+/* by default the direction of radiant gradient starts from the centre of the division and moves in circular direction */
+/* we can change the directions to -circle at top right,left, -circle at bottom right,left */
+#radial_gradient_container{
+    background-image: radial-gradient(circle at bottom right,orange,white,green);
+}
+/* by default the direction of conic gradient starts from the centre of the division and moves in conical direction */
+/* conic-gardient  */
+#conic_gradient_container{
+    background-image: conic-gradient(orange,white,green,blue,pink,white,black,red,magenta,navy);
+}
+#rainbow_gradient_container{
+    background-image: radial-gradient(circle at bottom left,violet,indigo,blue,green,yellow,orange,red);
+}

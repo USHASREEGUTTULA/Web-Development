@@ -1,0 +1,67 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#flower-container {
+    width: 250px;
+    height: 250px;
+    position: relative;
+    top: 150px;
+    left: 37.5%;
+
+}
+
+.petal {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,lightpink,purple);
+    border-radius: 100% 0%;
+    /* why absolute ,to project the petals in z axis */
+    position: absolute;
+    border-radius: 100% 0%;
+    transform: rotateZ(-45deg);
+    transition: transform 1s;
+    
+}
+
+#flower_bud{
+    width: 32%;
+    height: 32% ;
+    background-image: linear-gradient(lightgreen,darkgreen);
+    position: absolute;
+    /* why 100% top ,because it should come down of the petals and petal is having 100% width and height so to make the bud to come down it should have top as 100% */
+    top: 100%;
+    left: 34%;
+    border-radius: 0% 0% 50% 50%;
+    cursor: pointer;
+    /* 5 petals should be at back so bud should be greater than 5 petals that is 6 */
+    z-index: 6;
+}
+
+#flower_bud:hover~#left_first_petal{
+    transform: translate(-50px,-10px) rotate(-65deg);
+}
+
+#flower_bud:hover~#left_second_petal{
+    transform: translate(-80px,10px) rotate(-85deg);
+}
+
+#flower_bud:hover~#right_first_petal{
+    transform: translate(50px,-5px) rotate(-25deg);
+}
+
+#flower_bud:hover~#right_second_petal{
+    transform: translate(80px,-2px) rotate(-12.5deg);
+}
+
+#center_petal{
+    z-index: 5;
+}
+
+#right_first_petal{
+    z-index: 4;
+}
+
+
+

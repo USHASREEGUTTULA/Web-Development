@@ -1,0 +1,150 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+}
+
+@font-face {
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/ProductSansRegular.ttf);
+}
+
+#headings_container{
+    background-color: gray;
+    padding: 10px;
+
+    /* when ever we want to make the changes to be flexible on the children,make the parent display as flex */
+    /* display flex will effect the parent  */
+    display: flex;
+
+    /* without making display as flex we cannot use flex properties */
+    /* but flex direction will effect the children */
+
+    /* flex-direction by default it will be row ,i.e,the children will be alinged in a row and it behaves like inline elements  
+    to change that row to coloumn we use column,also we use row-reverese and column -reverse */
+    flex-direction: row;
+
+    /* if parent display is-flex
+    children will become inline elemnts */
+    
+}
+
+.headings{
+    background-color: greenyellow;
+    margin: 10px;
+}
+
+#headingss_container{
+    /* div is a block elemnt so dimension changes will be possible */
+    width: 30%;
+    background-color: greenyellow;
+    padding: 10px;
+    display: flex;
+    /* by default the flex wrap will be no wrap ,because the flex items now exceeds or overflows the given width range we need to wrap the flex items (children) inside the parent so use wrap   */
+    flex-wrap: wrap;
+}
+
+.headingss{
+    background-color: gray;
+    margin: 10px;
+}
+
+/* parent will be flex container ,children will be flex items */
+#blocks_container{
+    height: 300px;
+    background-color: gray;
+    padding: 10px;
+    display: flex;
+    
+    /* when the axis is parllel to the direction of flex items that is main axis
+    whenever we want to work with main axis go for justify-content   */
+    /* justify-content now has flex start and flex end which will make the changes on main axis  */
+    justify-content: center;
+
+    /* when the axis is perpendicular to the direction of flex items that is cross axis  
+     whenever we want to work with cross axis go for align-items */
+     /* align-items now has first baseline and last baseline which will the changes on cross axis */
+    align-items: center;
+}
+
+.blocks{
+    width: 50px;
+    height: 50px;
+    background-color: greenyellow;
+    margin: 10px;
+}
+
+#circular_blocks_container{
+    background-color: black;
+    display: flex;
+}
+.circular_blocks{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: greenyellow;
+}
+
+.circular_blocks:first-child{
+    /* when ever the first child should get more priority ...we are using margin right auto which will make the first child to occupy the full spaces on the webpage  */
+    margin-right: auto;
+}
+
+.circular_blocks:last-child{
+     /* when ever the last child should get more priority ...we are using margin left auto which will make the last child to occupy the full spaces on the webpage  */
+    margin-left: auto;
+}
+
+/* after both first and last child will get priority middle elements will be in middle only */
+#subject_names_container{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+}
+
+.subject_names{
+    color: greenyellow;
+    background-color: gray;
+    padding: 5px;
+    margin: 10px;
+}
+
+.subject_names:first-child{
+    /* flex -grow will be applied on the flex items only if the parent is flex container */
+    /* flex -grow works as margin auto only but it will increasing the priority of the first child */
+    /* by default flex-grow is 0 */
+    /* based on the content the flex grow works ,if content is more it will get much space */
+    /* if flex -grow is 1 ,2,3 ...and so on the priority i.e,the spaces will increase accordingly */
+    flex-grow: 1;
+}
+.subject_names:nth-child(2){
+    flex-grow: 1;
+}
+.subject_names:last-child{
+    flex-grow: 1;
+}
+
+#sections_container{
+    width: 50%;
+    padding: 10px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: gray;
+}
+
+.sections{
+    /* Width is given to dimension any elemnet */
+    width: 100px;
+    height: 100px;
+    background-color: greenyellow;
+    /* this is example of page responsiveness ,not device responsiveness */
+
+    /* when ever we want to shrink the elements and forth the elements based on the flex container width ,go for flex-basics
+    if flex-container width is 50% ,we should have 4 elements on top and 4 on bottom ,and if  flex-container width is 100% ,we should have 4 elements on top and 4 on bottom */
+
+    /*  flex-basics is also used to provide the dimensions for flex items only
+    if the parent is not flex we cant apply flex-basics*/
+    flex-basis: 20%;
+    margin: 10px;
+}

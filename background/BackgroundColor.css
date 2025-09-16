@@ -1,0 +1,24 @@
+#black_container{
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    
+}#color_container{
+    width: 100px;
+    height: 100px;
+    /* color name */
+    background-color: red;
+    background-color: teal;
+    /* rgb color code */
+    background-color: rgb(0, 128, 128);
+    /* rgb color code with alpha value */
+    background-color: rgba(0, 128, 128, 0.5);
+    /* hexadecimal color code */
+    background-color: #007f7f;
+    /* hexadecimal color code  with alpha value*/
+    background-color: #007f7f7f;
+    /* hsl color code */
+    background-color: hsl(360deg, 100%, 50%);
+    /* hsl color code with alpha value */
+    background-color: hsla(0deg, 100%, 80%, 0.5);
+}

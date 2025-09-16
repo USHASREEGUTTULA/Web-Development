@@ -1,0 +1,51 @@
+*{
+    padding: 0px;
+    margin:0px;
+}
+
+/* two things before using transition
+1.which element needs transition effect
+2.which css property needs transition effect */
+
+.containers{
+    width: 100px;
+    height: 100px;
+}
+#container{
+    
+    background-color: yellow;
+    /* these are the transition individual properties (property,duaration )*/
+    /* transition-property: width,height,background-color,border-radius;
+    transition-duration: 2s,2s,5s,5s; */
+    /* transition short hand property */
+    transition: width 2s,height 2s,background-color 2s,border-radius 2s;
+
+    /* when ever we want to make the duration same for all transition properties we use all */
+    transition: all 2s;
+
+}
+
+#container:hover{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    border-radius: 50%;
+}
+
+#image_container{
+    border-radius: 50%;
+    /* background-color: blue ; */
+    background-image: url(../../assets/images/Earth.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    transition-property: width,height,background-image;
+    transition-duration: 2s;
+}
+
+#image_container:hover{
+    width: 200px;
+    height: 200px;
+    background-image: url(../../assets/images/Sun.png);
+    background-size: 200px;
+    background-repeat: no-repeat;
+}

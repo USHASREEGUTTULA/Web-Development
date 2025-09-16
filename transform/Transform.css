@@ -1,0 +1,107 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.containers{
+    width: 100px;
+    height: 100px;
+    float: left;
+    /* why margin top in containers class is because for all 3 containers ..I want all 3 conatiners to have margin top */
+    margin-top: 250px;
+    cursor: pointer;
+    transition: transform 3s;
+}
+
+#red_container{
+    background-color: red;
+    /* why margin left in only red  container is because for only red containers ..I want to have margin left so that automatically remaining two containers which are attached to red will move to right */
+    margin-left: 37.5%;
+}
+
+#green_container{
+    background-color: green;
+}
+
+#blue_container{
+    background-color: blue;
+}
+/* -------------------------------------------------------------------------------------- */
+/* rotate functions */
+#red_container:hover{
+    /* rotate element on x axis */
+    transform: rotateX(360deg);
+}
+
+#green_container:hover{
+     /* rotate element on y axis */
+   transform: rotateY(360deg);
+}
+
+#blue_container:hover{
+     /* rotate element on z axis */
+    /* rotate z and rotate both are same */
+   transform: rotateZ(360deg);
+}
+/* -------------------------------------------------------------------------------------- */
+/* skew functions */
+#red_container:hover{
+     /* slant element on x axis */
+    transform: skewX(90deg)
+}
+
+#green_container:hover{
+    /* slant element on y axis */
+   transform: skewY(90deg)
+}
+
+#blue_container:hover{
+    /* slant element on x axis and y axis ,if only one value is given it will be only applied to xaxis */
+   transform: skew(30deg,20deg)
+}
+/* -------------------------------------------------------------------------------------- */
+/* scale functions */
+#red_container:hover{
+    /* to make changes on width(x axis) twice 100 px to 200px ,sacle factor should be given ,which is 100*2=200px so scale factor will be 2 */
+    /* scale will change the dimension of the elements from centre without disturbing other elements */
+    /* inside scale we will give scaling factor  */
+    transform: scaleX(2);
+}
+
+
+#green_container:hover{
+    /* to make changes on height(y axis) twice 100 px to 200px ,sacle factor should be given ,which is 100*2=200px so scale factor will be 2 */
+   transform: scaleY(2);
+}
+
+#blue_container:hover{
+    /* to make changes on width(x axis),height(y axis) twice 100 px to 200px ,sacle factor should be given ,which is 100*2=200px so scale factor will be 2,2 */
+    /* scaleZ() will not work because we are working on 2d elements and it has only x and y axis */
+    /* in scale() if we give only one value it will be applied on both x axis and yaxis */
+   transform: scale(2,2)
+}
+/* -------------------------------------------------------------------------------------- */
+/* translate functions */
+#red_container:hover{
+    /* translate will change the positions of the elemenets in xaxis (negative)-down */
+    transform: translateX(-10px)
+}
+
+
+#green_container:hover{
+    /* translate will change the positions of the elemenets in yaxis (negative)-up */
+   transform: translateY(-10px)
+}
+
+#blue_container:hover{
+   /* translate will change the positions of the elemenets in xaxis  and yaxis  */
+   /* translateZ() will not work because we are working on 2d elements and it has only x and y axis */
+    /* in translate() if we give only one value it will be applied on both x axis only */
+   transform: translate(10px ,10px)
+}
+/* -------------------------------------------------------------------------------------- */
+
+/* positive xaxis---->right 
+   negative xaxis---->left
+   positive yaxis---->down
+   negative yaxis---->up*/

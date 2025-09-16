@@ -1,0 +1,39 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+
+#container{
+    width: 100px;
+    height: 100px;
+    background-color: darkblue;
+    margin: 20px 0px 0px 20px;
+    transition: box-shadow 750ms;
+}
+/* in box shadow we are enabling the 3d projection,creating z axis projection */
+#container:hover{
+    /* syntax--->
+    box-shadow : horizontal offset(gap) , vertical offset, spread amount/blur amount ,color */
+    box-shadow: 10px 10px 0px gray;
+    box-shadow: -10px 10px 0px gray;
+    box-shadow: 10px -10px 0px gray;
+    box-shadow: -10px -10px 0px gray;
+}
+
+#click_here_button{
+    font-size: 100px;
+    font-family: ProductSans;
+    margin: 20px 0px 0px 20px;
+    padding: 0px 10px;
+    outline: none;
+    border: none;
+    border-radius: 30px;
+    background-color: peachpuff;
+    /* inset is used to get the shadow inside the box elements */
+    box-shadow: inset -10px -10px 10px rgb(242, 114, 2);
+}

@@ -1,0 +1,55 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+    transition: all 500ms;
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSans_Regular.ttf);
+}
+#simple_navigation_bar{
+    width: 100%;
+    height: 50px;
+    background-color: gray;
+    box-shadow: 0px 5px 5px black;
+}
+#electronic_gadgets_list{
+    display: flex;
+}
+.electronic_gadgets_list_items{
+    height: 40px;
+    color: white;
+    font-size: 30px;
+    list-style-type: none;
+    background-color: red;
+    margin-left: 10px;
+    padding: 10px 10px 0px 10px;
+    cursor: pointer;
+}
+.electronic_gadgets_list_items:hover{
+    color: red;
+    background-color: white;
+}
+#mobiles_list{
+    position: absolute;
+    top: 7.35%;
+    display: none;
+}
+#mobiles_list_item:hover>#mobiles_list{
+    display: block;
+    transform: translateX(45px);
+}
+.mobiles_list_items{
+    color: white;
+    background-color: red;
+    padding: 0px 10px;
+    border-radius: 10px;
+}
+.mobiles_list_items:hover{
+    box-shadow: 5px 5px 5px black;
+    transform: translateX(20px);
+}
+#samsung_galaxy_hyperlink{
+    text-decoration: none;
+}

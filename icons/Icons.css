@@ -1,0 +1,27 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.input_boxes{
+    margin: 5px;
+    font-size: 50px;
+    outline: none;
+    border: 2px solid darkblue;
+}
+
+.user_icon{
+    font-size: 15px;
+    color: darkblue;
+    position: relative;
+    top: 1.35px;
+    left: -25px;
+}
+
+.eye_icon{
+    font-size: 15px;
+    color: darkblue;
+    position: relative;
+    top: 1px;
+    left: -25px;
+}

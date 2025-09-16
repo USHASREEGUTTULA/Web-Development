@@ -1,0 +1,37 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.buttons{
+    font-size: 150px;
+    width: 200px;
+    height: 200px;
+    outline: none;
+    border: none;
+    border-radius: 50%;
+}
+
+.buttons:hover{
+    color: blue;
+}
+#earth{
+    width: 220px;
+    margin-left: 40%;
+    transition: transform 10s linear;
+}
+
+#x_button{
+    margin-left: 25%;
+}
+
+#x_button:hover~#earth{
+    transform: rotateX(360deg);
+}
+
+#y_button:hover~#earth{
+    transform: rotateY(360deg);
+}
+#z_button:hover~#earth{
+    transform: rotateZ(360deg);
+}

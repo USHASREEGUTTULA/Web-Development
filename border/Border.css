@@ -1,0 +1,52 @@
+.headings{
+    font-size: 50px;
+    border-width: 5px;
+    border-color: blue;
+}
+/* for border it is mandatory to provide the style. 
+
+If at all we dont provide the style then the border will not apply,
+even if we dont provide the width and color ,by default size will be 1px and color will be black 
+but for style their is not default value */
+
+/* types of styles */
+#solid_border_heading{
+    border-style: solid;
+}
+#dashed_border_heading{
+    border-style: dashed;
+}
+#dotted_border_heading{
+    border-style: dotted;
+}
+#double_border_heading{
+    border-style: double;
+}
+#inset_border_heading{
+    border-style: inset;
+    border-color: yellow;
+}
+#outset_border_heading{
+    border-style: outset;
+    border-color: yellow;
+}
+
+.containers{
+    width: 100px;
+    height: 100px;
+    border-width: 15px;
+    border-color: gray;
+    background-size: 100%;
+}
+/* groove and ridge are also border styles */
+
+/* for groove 1st border will be in inset style second will be outset style */
+#earth_image_container{
+    background-image: url(../../assets/images/Earth.png);
+    border-style: groove;
+}
+/* for ridge 1st border will be outset style second will be inset style */
+#sun_image_container{
+    background-image: url(../../assets/images/Sun.png);
+    border-style: ridge;
+}

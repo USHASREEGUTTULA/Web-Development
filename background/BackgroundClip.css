@@ -1,0 +1,24 @@
+@font-face {
+    font-family: DancingScript;
+    src: url(../../assets/fonts/DancingScript.otf);
+}
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+.headings{
+    width: fit-content;
+    font-size: 100px;
+    color: transparent;
+}
+#canva_heading{
+    background-image: linear-gradient(to bottom right,skyblue,blue,rgb(137, 9, 137));
+    font-family: DancingScript;
+    background-clip: text;
+}
+/* background clip is used to clip the image and stays at the back of content and we need to convert the content as transparent so that we can fit the cliped background inside the content */
+#instagram_heading{
+    background-image: linear-gradient(to right,blue,magenta,red,orange);
+    font-family: ProductSans;
+    background-clip: text;
+}

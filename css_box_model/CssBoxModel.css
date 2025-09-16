@@ -1,0 +1,74 @@
+/* Box model in css represents the spaces inside and outside  the elements */
+
+/* we are using the universal selector to remove all the elements default spaces because we also dont know which elements have spaces and which elemnets doesnt have spaces */
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+/* body is also a block element because when we apply border in body section it will occupy 100% width*/
+body{
+    font-size: 50px;
+}
+
+/* all html elements are known as box elements */
+/* apply the border for all the elements */
+.apply_border{
+    border: 1px solid red;
+}
+
+/* Now we are designing the margin space and padding space for all the html ntg but box elemnts */
+/* margin space - spaces outside the border */
+/* border space -spaces between margin and padding */
+/* padding space -spaces inside the border */
+#division{
+    /* Same like border radius margin also take 1,2,4 values */
+
+    /* one value -to apply on all sides*/
+    margin: 10px;
+
+    /* two-value-to apply on opp sides 
+    that is top and bottom will take one value
+    left and right will take another value */
+    margin: 10px 20px;
+
+    /* four values -applys in clockwise direction */
+    margin: 10px 20px 30px 40px;
+
+}
+
+#heading{
+    /* Same like border radius padding also take 1,2,4 values */
+
+    /* one value -to apply on all sides*/
+    padding: 10px;
+
+    /* two-value-to apply on opp sides 
+    that is top and bottom will take one value
+    left and right will take another value */
+    padding: 10px 20px;
+
+    /* four values -applys in clockwise direction */
+    padding: 10px 20px 30px 40px;
+}
+
+.images{
+    width: 100px;
+}
+
+#sun_image{
+    padding: 10px;
+    /* margin-left is used when we want margin space to be given on left side */
+    margin-left: 20px;
+}
+
+#earth_image{
+    /* padding cant take negative values because content cannot merge or overlap with border */
+    padding: 10px;
+    /* margin can take negative values because it is applied outside the content so it can overlap two elements */
+    margin-left: -50px;
+}
+
+/* why border has color,but why margin and padding doesnt have color */
+/* ans-if we have border ,margin ,padding all 3 has colors for each element we will have 3 colors which will create the confusion 
+if all three dont have colors ,thn every thing will be in space that is why we made border visible remaining 2 not visible  */

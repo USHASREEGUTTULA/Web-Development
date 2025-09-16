@@ -1,0 +1,95 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-size: 30px;
+    font-family: ProductSans;
+}
+
+@font-face {
+    font-family: Productsans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+
+/* Display is the way of controlling the displaying of the elemnets */
+/* by default the elements will be displayed ,we need to control them */
+
+/* by default ,all block elements will have display as block as default value */
+/* for block elemnts dimension changes can be possible  */
+#heading{
+    background-color: rgb(215, 82, 82);
+    width: 25%;
+    height:50px ;
+    display: inline;
+}
+#division{
+    background-color: rgb(122, 221, 122);
+    width: 30%;
+    height: 40px;
+    display: inline;
+}
+#paragraph{
+    color: white;
+    background-color: rgb(123, 123, 217);
+    width: 50%;
+    display: inline;
+}
+/* by default ,all inline elements will have display as inline as default value */
+/* for inline elemnts dimension changes canot be possible */
+
+#span{
+    background-color: rgb(237, 237, 96);
+    width: 25% ;
+    height:50px ;
+    display: block;
+}
+#italics{
+    background-color: rgb(235, 12, 124);
+    width:35% ;
+    height: 40px;
+    display:inline; 
+}
+/* for inline elements if we want the dimension changes to be applicable we have to make their display as inline-block ,so that it will act like block element also and inline elemnt also */
+#quotes{
+    background-color: violet;
+    width: 20%;
+    height: 35px;
+    display: inline-block;   
+}
+
+#hover_here_button{
+    font-size: 50px;
+    padding: 0px 15px;
+    outline: none;
+    border: none;
+    background-color: lightgray;
+    border-radius: 10px;
+    box-shadow: inset -5px -5px 5px gray;
+    cursor: pointer;
+    transition: transform 250ms;
+}
+
+#shoe{
+    width: 150px;
+}
+
+/* when ever we are hovering on the button ,the button will go inside and come out by doing scale */
+#hover_here_button:active{
+    transform: scale(0.8);
+}
+
+/* when ever we want the element not to be displayed ,we use dispaly as none */
+/* now ,when ever we are hovering on the hover_here_button the shoe should not be displayed that is shoe should not be present */
+#hover_here_button:hover~#shoe{
+    display: none;
+}
+
+/* now ,when ever we are activing on the hover_here_button the shoe should not be displayed that is shoe will be present and not visible ,so ultimately we are making it temporarily hidden */
+#hover_here_button:active~#shoe{
+    filter: opacity(0);
+}
+
+.spacings{
+    margin-top: 50px;
+}
+
+/* To make any elemnt not to be displayed on the webpage ,we can use display none or filter opacity as 0 */

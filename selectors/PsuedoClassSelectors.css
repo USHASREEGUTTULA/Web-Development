@@ -1,0 +1,128 @@
+body{
+    /* to increase the font size of the hyperlink text */
+    font-size: 35px;
+}
+/* --------------------------------------------------------------- */
+/* Syntax */
+
+/* selector:psuedo-class{
+        property:value;
+}
+*/
+/* --------------------------------------------------------------- */
+
+/* class-selectors are used when we know how many elements we want to make the same changes */
+/* psuedo-class-selectors are used when we dont know how many elements we want to make the same changes 
+Always elements shows its fake behaviour*/
+
+/* --------------------------------------------------------------- */
+
+/* link which are not visited */
+.hyperlinks:link{
+    color: orange;
+}
+/* links which are visited */
+.hyperlinks:visited{
+    color: red;
+}
+/* link which are just clicked will become active */
+.hyperlinks:active{
+    color: lawngreen;
+}
+.hyperlinks{
+/* to remove the text decorations like underline */
+text-decoration: none
+}
+
+/* link whenever we hover */
+.hyperlinks:hover{
+    /* to get underline whenever u want to hover on the link */
+    text-decoration: underline;
+    /* color: pink;
+    background-color: black; */
+}
+
+/* --------------------------------------------------------------- */
+#parent_division{
+    width: fit-content;
+    height: 100px;
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+
+.child_division{
+    width: 100px;
+    height: 100%;
+    float: left;
+    border: 2px solid blue;
+    margin-right: 10px;
+}
+/* --------------------------------------------------------------- */
+
+/* here we have used psuedo class selector,group selector,child selector */
+/* Here we have used pseudo class selector (first child and last child)instead of class selector because we dont know the first child will be always first child or last child will be always last child  */
+#parent_division:hover>.child_division:first-child,#parent_division:hover>.child_division:last-child{
+    background-color: blue;
+}
+/* --------------------------------------------------------------- */
+
+/* /* Here we have used pseudo class selector (nth-child and nth-last child)instead of class selector because we want to go in forward direction we use nth-child ,when we want to go in backward direction we use nth-last-child */
+#parent_division:hover>.child_division:nth-child(3),#parent_division:hover>.child_division:nth-last-child(3){
+    background-color: red;
+    border: 2px solid red;
+}
+/* --------------------------------------------------------------- */
+
+/* required inputs are manadatory */
+.inputs:required{
+    border: 1px solid red;
+}
+/* read only inputs cannot be changed */
+.inputs:read-only{
+    background-color: lightblue;
+    border: 1px solid black;
+}
+/* disabled input boxes canot be changed or touched */
+.inputs:disabled{
+    border: 2px dashed black;
+}
+/* acts like active in hyperlinks */
+.inputs:focus{
+    border: 1px solid blueviolet;
+}
+/* --------------------------------------------------------------- */
+
+.inputs{
+    outline: none;
+}
+
+#css_validate_heading{
+    font-size: 45px;
+    background-color: gray;
+    color: white;
+}
+
+.radio_buttons,.terms_checkbox{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+#validate_submit_button{
+    outline: none;
+    border: none;
+    font-size: 45px;
+    background-color: gray;
+    color: white;
+}
+
+.inputs:valid{
+    color: green;
+}
+
+.inputs:invalid{
+    color: red;
+}
+
+
+

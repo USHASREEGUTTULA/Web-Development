@@ -1,0 +1,22 @@
+#ambulance_table{
+    border-collapse: collapse;
+}
+.table_datas{
+    color: blue;
+    border: 1px solid red;
+}
+.empty_cell,#o_cell{
+    border: none;
+}
+#first_g_cell{
+    border-bottom: none;
+}
+#second_g_cell{
+    border-right: none;
+}
+#first_d_cell{
+    border-left: none;
+}
+#second_d_cell{
+    border-top: none;
+}

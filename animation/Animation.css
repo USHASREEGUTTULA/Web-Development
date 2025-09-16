@@ -1,0 +1,59 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#color_ball{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#color_ball:hover{
+    animation-name: toAnimateColorBallToPerformWPattern;
+    animation-duration: 5s;
+}
+
+/* What is the main difference between transition and animation?
+Transition----> When ever we want to perform smooth and gradual changes between two states 
+        ---->When ever the transition effect is completed ,it will end the effect smooth and gradually only
+        ----> to give life to transition ,only when elements will show fake behaviour
+Animation----> When ever we want to perform smooth and gradual changes between  multiple states
+        ---->When ever the animation effect is completed ,it will end the effect flickerly*/
+
+@keyframes toAnimateColorBallToPerformWPattern{
+
+/* By default the scale value will be 1 so in 1 st frame we need original size of the ball .. 
+in 2 nd frame we need the color ball to be disappered ,in 3 rd frame we need to double the size of the color ball,
+in 4 th frame again it has to disapper ,in 5th frame the size should be back to original size of the ball */
+
+/* we have animation which is done by frames ,starts from 0% to 100% that means we can have 101 frames 
+but if we want 202 frames we can go for 0,0.5,1 frames etc, t
+like that we have 303 frames tooo... */
+
+/* for 0 to 100% we have to have size changes (scale),color changes (background-color)and position changes(translate) */
+    0%{
+        transform: translate(0px,0px) scale(1);
+        background-color: orange;
+    }
+    25%{
+        transform: translate(0px,500px) scale(0);
+        background-color:magenta;
+    }
+    50%{
+        transform: translate(250px,250px) scale(2);
+        background-color: blue;
+    }
+    75%{
+        transform: translate(500px,500px) scale(0);
+        background-color: hotpink;
+    }
+    100%{
+        transform: translate(500px,0px) scale(1);
+        background-color: green;
+    }
+
+
+}

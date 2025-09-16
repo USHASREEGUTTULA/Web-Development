@@ -1,0 +1,53 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#shoe_container{
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    position: relative;
+    top: 150px;
+    left: 37.5%;
+    cursor: pointer;
+    border: 3px solid gray;
+    background-image: linear-gradient(white,lightgray);
+}
+
+#shoe_image{
+    width: 250px;
+    height: 250px;
+    position: relative;
+    top: 10px;
+    left: 10.5%;
+    transition: transform 2s;
+}
+
+#shoe_container:hover>#shoe_image{
+    transform: rotate(-90deg) scale(2) translate(10px,-100px );
+}
+
+.shoe_details{
+    position: relative;
+    bottom: 80%;
+    transition: color 1s 1s;
+    color: transparent;
+    margin-left: 35%;
+}
+
+#shoe_name{
+    font-size: 40px;
+}
+
+#shoe_price{
+    font-size: 40px;
+}
+
+#shoe_description{
+    font-size: 20px; 
+}
+
+#shoe_container:hover>.shoe_details{
+    color: black;
+}

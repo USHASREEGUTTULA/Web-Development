@@ -1,0 +1,33 @@
+.containers{
+    width: 300px;
+    height: 300px;
+}
+#image_container{
+
+    /* insert an image  */
+    background-image: url(../../assets/images/BasketBallImage.png);
+
+    /* used to adjust the size of the background image ,if the size of the image is bigger than the container */
+    /* we should not use width and height attributes ,directly give width and height */
+    background-size: 10%;
+
+    /* to give background colour of the image */
+    background-color: gray;
+
+    /* to repeat the image along x axis ,y axis  */
+    /* to not repeat the image also  */
+    background-repeat: repeat-x;
+
+    /* by default the position will be top left ,but now u can change the position to top left,top right,top,bottom left,bottom left ,bottom and center */
+    background-position: center;
+}
+
+#image_task_container{
+   /* when ever multiple background image properties are needed to be used ,then u write in one background image only but with preference ,which property u write firt that will exceute first */
+   /* we have to use transparent not just by giving alpha value but by directly giving transparent name */
+    background-image: linear-gradient(to bottom right,blue,transparent,transparent,transparent,blue), radial-gradient(transparent 50%,red),
+    url(../../assets/images/BasketBallImage.png);
+    background-size: 100%;
+    background-repeat:no-repeat;
+    
+}

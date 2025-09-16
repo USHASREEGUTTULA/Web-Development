@@ -1,0 +1,64 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    width: 100%;
+    height: 550px;
+    background-color: black;
+}
+#ambulance_sirens_container{
+    width: 300px;
+    height: 100px;
+    position: relative;
+    top: 250px;
+    left: 37.5%;
+}
+
+.ambulance_sirens{
+    width: 50%;
+    height: 100%;
+    float: left;
+    border-radius: 30px 30px 0px 0px;
+    /* to do the animation multiple times we have to do iteration count which is not possible in transition it can be done only 1 time */
+    animation-iteration-count: infinite;
+    animation-duration: 500ms;
+    animation-timing-function: ease;
+    animation-play-state: running;
+    animation-delay: 10s;
+}
+
+#red_siren{
+    animation-name: toAnimateRedSiren;
+}
+
+#blue_siren{
+    animation-name: toAnimateBlueSiren;
+}
+
+@keyframes toAnimateRedSiren{
+    /* 0% is from and 100% is to */
+    /* red turn on and off */
+    from{
+        background-color: red;
+        box-shadow: -20px -20px 30px red,20px -20px 30px red,20px 20px 30px red,-20px 20px 30px red;
+    }
+    to{
+        background-color: transparent;
+    }
+}
+
+
+@keyframes toAnimateBlueSiren{
+    /* blue turn off and on */
+    from{
+        background-color: transparent;
+    }
+    to{
+        background-color: blue;
+        box-shadow: -20px -20px 30px blue,20px -20px 30px blue,20px 20px 30px blue,-20px 20px 30px blue;
+   
+    }
+}
+

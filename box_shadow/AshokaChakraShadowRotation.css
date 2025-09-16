@@ -1,0 +1,30 @@
+body{
+    background-color: gray;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#ashoka_chakra{
+    width: 250px;
+    height: 250px;
+    background-image: url(../../assets/images/Ashoka\ Chakra.png);
+    background-size: 100%;
+    margin:200px auto;
+    border-radius: 50%;
+    transition: all 3s;
+}
+
+#ashoka_chakra:hover{
+    /* orange shadow on top 
+    white shadow on bottom left
+    green shadow on bottom right */
+     box-shadow: 0px -50px 0px orange,-50px 50px 0px white,50px 50px 0px green;
+    transform: rotateZ(360deg);
+} 
+
+
+
+

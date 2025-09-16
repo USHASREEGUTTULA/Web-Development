@@ -1,0 +1,66 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: Productsans;
+}
+
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+
+.headings{
+    font-size: 60px;
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    font-weight: bold;
+    /* for few decorations like overline if padding and margin is 0px ,overline will not be visible so we shifted the position of heading so that the overline will be visible */
+    position: relative;
+    top: 10px;
+}
+#web_heading{
+    /* to decorate the text we can give 4 values ...same as border(width,style ,color) */
+    text-decoration: overline 5px solid red;
+    margin: 5px;
+}
+#web_paragraph{
+    /* to provide gap between heading and paragraph because we have removed by default spaces */
+    margin: 10px;
+    /* to control the font size of the text */
+    font-size: 30px;
+    /* justify make the left and right side of the paragraph with equal spaces */
+    text-align: justify;
+    /* convert the text to pascal casing */
+    text-transform: capitalize;
+    /* to give spaces between letters */
+    letter-spacing: 2px;
+    /* to give spaces between words */
+    word-spacing: 5px;
+    /* to give spaces between lines  */
+    line-height: 50px;
+    /* to control the boldness of the font */
+    font-weight: bold;
+}
+
+#web_development_heading{
+    
+    /* same as box shadow ..we have text shadow ..we can apply box shadow inside and outside but for text shadow we can apply the shadow only on outside */
+    text-shadow: 5px 5px 3px lawngreen;
+}
+
+#india_heading{
+    color: white;
+    /* shadow orange on top left (-,-),text colour as white ,shadow green on bottom right(+,+) */
+    text-shadow: -3px -3px 0px orange,3px 3px 0px green;
+    transition: transform 5s;
+    
+}
+/* extra -circular-activity */
+#india_heading:hover{
+    transform: rotate(360deg);
+    background-image: url(../../assets/images/Ashoka\ Chakra.png);
+    background-size: 70px;
+    background-repeat: no-repeat;
+   background-position: center;
+}

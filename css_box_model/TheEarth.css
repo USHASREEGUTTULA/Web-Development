@@ -1,0 +1,69 @@
+/* we are using the universal selector to remove all the elements default spaces because we also dont know which elements have spaces and which elemnets doesnt have spaces */
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#earth_legend{
+    /* to move the earth legend right side ,we have to create spaces on left side so use margin left */
+    margin-left: 20px;
+    font-size: 30px;
+}
+
+#earth_fieldset{
+    /* size of fieldset container as a square */
+    width: 350px;
+    height: 350px;
+
+    /* to move that square to centre */
+    /* we use 125px for top and bottom spaces 
+    auto- for left and right spaces of the fieldset  */
+    margin: 125px auto;
+
+    /* we are going for background image instead of image because for image we cant change the position to left right or centre we can only change its dimensions so we go for background image */
+    background-image: url(../../assets/images/Earth.png);
+
+    /* adjust the earth image */
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#earth_fieldset:hover{
+    background-size: 50%;
+    background-position: left;
+    border: 15px double blue;
+}
+
+/* child selector */
+/* fieldset is parent and heading is child */
+#earth_fieldset:hover>#earth_heading{
+    width: fit-content;
+    color: blue;
+    background-color: lightblue;
+    /* margin dimensions on top and bottom  are same 30px 
+    for right no need of any space so 0px
+    for left 55% because it shouldnot touch the image */
+    margin: 30px 0px 30px 55%;
+}
+/* child selector */
+/* fieldset is parent and paragraph is child */
+#earth_fieldset:hover>#earth_paragraph{
+    color: blue;
+    font-size: 20px;
+    /* for left 55px because it shouldnot touch the paragraph */
+    margin-left: 55%;
+}
+
+#earth_fieldset:hover>#earth_legend{
+    color: blue;
+    border: 1px solid blue;
+    /* beacuse the earth legend should move to right while hover so create space at left  */
+    margin-left: 60%;
+}
+
+.earth_details{
+    /* before hovering the heading and paragraph should not be visible  */
+    /* after hovering it should be visible */
+    color: transparent;
+}

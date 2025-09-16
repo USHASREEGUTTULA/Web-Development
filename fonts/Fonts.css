@@ -1,0 +1,41 @@
+ /* google fonts(@import) */
+ /* import statement must have to be the first statement in the css file */
+ @import url('https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&display=swap');
+
+ /* element selector */
+.headings{
+    font-size: 40px;
+    color: red;
+    background-color: aquamarine;
+    text-align: center;
+}
+/* font family property */
+#web_development_heading{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+/* google fonts(links) -in html file*/
+#moon_dance_heading{
+    font-family: Moon Dance;
+}
+ /* google fonts(@import)-in css file */
+ #merry_chirstmas_heading{
+    font-family: Mountains of Christmas;
+ }
+ /* downloaded fonts */
+ @font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+ }
+
+ #core_java_heading{
+    font-family: ProductSans;
+ }
+
+ @font-face {
+    font-family: NeueMachina;
+    src: url(../../assets/fonts/NeueMachina-Light.otf);
+ }
+
+ #core_python_heading{
+    font-family: Neuemachina;
+ }

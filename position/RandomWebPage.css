@@ -1,0 +1,69 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    /* we are giving these properties here in * because it will get applied to all the furturistic elements */
+    font-family: ProductSans;
+    text-align: center;
+}
+
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+
+#header{
+    /* exact frame */
+    width: 100%;
+    height: 600px;
+    color: blue;
+    font-size: 100px;
+    background-image: radial-gradient(circle,lightblue,lightpink);
+}
+
+.navigation_bars{
+    width: 100%;
+    height: 50px;
+    font-size: 45px;
+    color: white;
+    background-color: hotpink;
+}
+
+#image_section{
+    width: 100%;
+    height: 650px;
+    background-image: url(../../assets/images/Nature.jpg);
+    /* background size is 100% ,so image will not be repeated ...so no need of using background repeat */
+    background-size: 100%;
+}
+
+#paragraph_heading{
+    font-size: 50px;
+}
+
+#paragraph{
+    font-size: 25px;
+}
+
+#first_navigation_bar,#second_navigation_bar{
+    /* it will make the position of navigation bar as sticky ,and when and where to be sticky for that we need to provide the offset properties */
+    position: sticky;
+    /* when ever the navigation bar reaches top of the web page that is 0px and thn it should stick there only */
+    top: 0px;
+}
+
+#top_button{
+    width: 75px;
+    height: 75px;
+    color: white;
+    background-color: cadetblue;
+    font-size: 40px;
+    outline: none;
+    border: none;
+    border-radius: 50%;
+     /* it will make the position of button  as fixed ,and when and where to be fixed for that we need to provide the offset properties */
+    position: fixed;
+    /* from 30px from right and bottom it should get fixed */
+    right: 30px;
+    bottom: 30px;
+    cursor: pointer;
+}

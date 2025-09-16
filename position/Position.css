@@ -1,0 +1,53 @@
+*{
+    /* we are removing all the default spaces */
+    padding: 0px;
+    margin: 0px;
+}
+
+#blue_container{
+
+    
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    /* position is used to control the way of positioning of the elemnets */
+    /* by default the position is static-top left */
+    /* if it is static ,even if we give offset properties it will not move  */
+    /* if it is dynamic ,the offset properties are applied and moved ,if we provide the position as relative*/
+    /* relative position will change from its original position */
+    position: relative;
+    /* we are not allowed to use ...top and bottom at one hand ,right and left at one hand --->
+    because top will dominate bottom */
+    /* when position is changed by using margin top and margin left ,why position-->
+    because margin will create spaces ,but position will not create spaces */
+    top: 10px;
+    left: 10px;
+    /* when position is changed by using translate ,why position--->
+    because translate will be applied from second time ,but for the first time we have to apply position */
+    transition: transform 2s;
+     /* why translate from second time ...because translate will be done whenever we are hovering */
+}
+
+#blue_container:hover{
+    cursor: pointer;
+    transform: translate(50px,50px);
+}
+
+/* if we keep the position of yellow conatainer as absolute ,he will check if the parent(red_container) is dynamic or not ,if it is not dynamic it will go to parents parent which is body because by default body has position as relative */
+
+#parent_container{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+}
+
+ /* absolute position will change from its parent position */
+ #child_container{
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+ }

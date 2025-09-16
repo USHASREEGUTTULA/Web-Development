@@ -1,0 +1,39 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+#web_development_heading{
+    width: fit-content; 
+    font-size: 100px;
+    font-family: ProductSans;
+    background-image: linear-gradient(to right,violet,indigo,blue,green,yellow,orange,red);
+
+    /* when ever we are using width as fit content we cant use text -align as center because on its left there is no content to fit  and that is why we are creating margin*/
+    margin: 0px auto;
+    background-clip: text;
+    color: transparent;
+    border-bottom: 2px solid red;
+    /* we are having 7 colors and each colour is 100 % ,so 7 colors 700% */
+    /* now background-size is 1400% ,so each color will be repeated twice when we hover */
+    /* background-size is not only used for controlling the size of background images ,but also for gradients 
+    so here the changes are coming for gradient */
+    background-size: 1400%;
+
+    /* transition short hand property */
+    transition: background-position 14s linear 7s;
+
+    /* transition-timing-function: linear;
+    transition-delay: 7s; */
+
+    cursor: pointer;
+}
+
+#web_development_heading:hover{
+    background-position: 1400%;
+}
+
+@font-face {
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}

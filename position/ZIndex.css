@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    width: 100%;
+    height: 650px;
+}
+
+.containers{
+    width: 100px;
+    height: 100px;
+    /* Why position is taken as absolute ,why not relative?
+
+    if the position is relative ---> We can only change the position of the container from its original position  but now we want to project all red,green ,blue containers in z axis so we need to calculate the bottom and left offset properties for each containers which will be hard task so ...to avoid this ..
+
+    if the position is  absolute-----> We can change the position of the container from its parents position  
+    so now the parent for all the 3 containers is body ,so body will arrange all 3 containers at its 0,0 position now from 0,0 position all the containers will be shifted to z axis easily without any calculations*/
+    position: absolute;
+}
+
+#red_container{
+    background-color: red;
+    
+    /* why we are using zindex 
+    z index is used to priotizing the position of the elements ,,,which element should be on top and bottom
+    if z index  is greater for red container than other containers ..then red container will come on top*/
+    z-index: 3;
+}
+
+#green_container{
+    background-color: green;
+    top: 10px;
+    left: 10px;
+    z-index: 2;
+}
+
+#blue_container{
+    background-color: blue;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}

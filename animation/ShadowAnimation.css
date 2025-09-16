@@ -1,0 +1,98 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: ProductSans;
+    transition: transform 250ms;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assests/fonts/ProductSansRegular.ttf);
+}
+body{
+    height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.containers{
+    position: absolute;
+}
+#circular_container{
+     width: 100px;
+    height: 100px;
+    background-color: black;
+    border-radius: 50%;
+    box-shadow: 130px 110px 0px red,-80px 150px 0px yellow,-180px 0px 0px blue,0px -180px 0px green;
+    /* animation-name: toAnimateShadows;
+    animation-duration: 7.5s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate; 
+    animation-fill-mode: both; */
+    animation: toAnimateShadows 7.5s ease-in-out  infinite alternate both; 
+}
+#login_form_container{
+    width: 350px;
+    height: 250px;
+    background-color: transparent;
+    border: 3px solid darkblue;
+    border-radius: 50px;
+    backdrop-filter: blur(50px);
+}
+#login_form_heading{
+    text-align: center;
+    font-size: 50px;
+    color: black;
+}
+.inputs{
+    width: 85%;
+    font-size: 30px;
+    outline: none;
+    border: none;
+    position: relative;
+    top: 10px;
+    left: 23.5px;
+    margin-bottom: 20px;
+    padding-left: 10px;
+}
+.input_boxes{
+    color: black;
+    background-color: transparent;
+    border-bottom: 2px solid darkblue;
+}
+.input_boxes:hover{
+    transform: scale(1.05);
+}
+.input_boxes::placeholder{
+    color: black;
+}
+.input_button{
+    width: 87.5%;
+    font-size: 35px;
+    padding: 0px;
+    color: white;
+    background-color: darkblue;
+    cursor: pointer;
+    border-radius: 7.5px;
+}
+.input_button:active{
+    transform: scale(1);
+}
+
+@keyframes toAnimateShadows{
+    from{
+        transform: rotateZ(0deg);
+    }
+    25%{
+        transform: rotateZ(-360deg) scale(1.5);
+    }
+    50%{
+        transform: rotateZ(720deg) scale(2);
+    }
+    75%{
+        transform: rotateZ(-360deg) scale(0.5);
+    }
+    to{
+        transform: rotateZ(360deg) scale(1);
+    }
+}

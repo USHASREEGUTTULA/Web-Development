@@ -1,0 +1,12 @@
+h1{
+    /* property:value */
+    color: aqua;
+    background-color: pink;
+    width: fit-content;
+}
+
+p{
+    color: blueviolet;
+    background-color: aquamarine;
+    border: 1px solid rebeccapurple;
+}

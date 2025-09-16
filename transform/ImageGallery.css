@@ -1,0 +1,50 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+.images{
+    width: 100px;
+    height: 100px;
+    margin-top: 400px;
+    border-radius: 15px;
+    cursor: pointer;
+
+    /* to overlapp the elemnets */
+    /* margin can take negative values because it is applied outside the content 
+    so it can overlap two elements */
+    margin-left: -50px;
+    /* skew by default slant on left side ,if we give negative value it will slant on right side */
+    transform: skew(-30deg);
+    transition: transform 2s;
+}
+
+#charminar_image{
+    /* instead of center tag we have to use margin left on  first image */
+    margin-left: 35%;
+}
+    /* to get the images at center for all images adjust the x axis px in  translate function */
+#charminar_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+
+}
+
+#flower_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+}
+
+#nature_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+}
+
+#spiderman_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+}
+
+#cable_bridge_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+}
+
+#bilra_mandir_image:hover{
+    transform:skew(0deg) rotateY(360deg) translate(50px,-250px) scale(3);
+}

@@ -1,0 +1,100 @@
+/* ---------------------------------------------------------------------------------- */
+/* child seclectors */
+#parent_section{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+#child_section{
+    width: 50%;
+    height: 50%;
+    background-color: yellow;
+}
+/* child selectors can be done by using > symbol */
+#parent_section:hover>#child_section{
+    background-color: red;
+}
+/* ---------------------------------------------------------------------------------- */
+/* decendent selectors */
+
+/* ascedent */
+#grand_father_section{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+}
+/* child */   
+                /* ascendent */
+#father_section{
+    width: 50%;
+    height: 50%;
+    background-color: yellow;
+}
+/* decendent */
+               /* child */  
+#son_section{
+    width: 50%;
+    height: 50%;
+    background-color: lightgreen;
+}
+                /* decendent */
+#grand_son_section{
+    width: 50%;
+    height: 50%;
+    background-color: red;
+}
+
+/* ---------------------------------------------------------------------------------- */
+
+/* immediate parent is not ascendent */
+/* immediate child is not decendent */
+
+/* ascendent-----------child-------------decendent */
+
+/* ---------------------------------------------------------------------------------- */
+
+/* decendent selectors can be selected by using space  */
+#grand_father_section:hover #son_section{
+    background-color: black;
+}
+
+#father_section:hover #grand_son_section{
+    background-color: deeppink;
+}
+/* ---------------------------------------------------------------------------------- */
+/* adjacent sibling selector */
+/* general sibling selector */
+
+.containers{
+    width: 100px;
+    height: 100px;
+    float: left;
+}
+#first_containers{
+    background-color: aqua;
+}
+#second_containers{
+    background-color: lightcoral;
+}
+#third_containers{
+    background-color: lightblue;
+}
+#fourth_containers{
+    background-color: lightgoldenrodyellow;
+}
+#fifth_containers{
+    background-color: lightpink;
+}
+/* ---------------------------------------------------------------------------------- */
+
+/* adjacent sibling selector can be selected by using + symbol */
+#first_containers:hover+#second_containers{
+    background-color: red;
+}
+/* ---------------------------------------------------------------------------------- */
+
+/* general sibling selector can be selected by using ~ symbol */
+#second_containers:hover~#fifth_containers{
+    background-color: blueviolet;
+}
+/* ---------------------------------------------------------------------------------- */

@@ -1,0 +1,48 @@
+.containers{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+}
+#circular_radius{
+    /* one value to apply to all sides */
+    border-radius: 5px;
+    /* two values to apply to diagonal sides */
+    border-radius: 5px 10px;
+    /* four values to apply for all sides in clockwise direction 
+    top left-----top right----bottom right----bottom left*/
+    border-radius: 5px 10px 15px 20px;
+}
+#elliptical_radius{
+    background-image: linear-gradient(red,magenta,hotpink,pink);
+    /* one value to apply to all sides 
+     before / xaxis ,after / yaxis */
+    border-radius: 5px/10px;
+    /* two values to apply to diagonal sides 
+     before / xaxis ,after / yaxis*/
+    border-radius: 10px 50px/50px 10px;
+    /* four values to apply for all sides in clockwise direction 
+    top left-----top right----bottom right----bottom left
+     before / xaxis ,after / yaxis*/
+    border-radius: 5px 10px 15px 20px/20px 15px 10px 5px;
+}
+
+#square_circle{
+    /* one radius is enough for circle */
+    border-radius: 50%;
+}
+
+#rectangle_ellipse{
+    background-image: linear-gradient(pink,purple);
+    width: 300px;
+    height: 150px;
+    /* 50 % in each width and height */
+    /* two radius are required for ellipse */
+    border-radius: 150px/75px;
+}
+
+#water_droplet{
+    background-image: linear-gradient(lightblue,blue);
+    /* we go for 9 elements.github for complicative elliptical radius */
+    /*border-radius: x1,x2,x3,x4 / y1,y2,y3,y4  */
+    border-radius: 100% 0% 68% 32%/63% 0% 100% 37%;
+}
