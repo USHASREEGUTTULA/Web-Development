@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- absolute path container -->
+    <div style="width: 50%;height: 2000px;float: left;background-color: crimson;">
+         <h1 style="text-align: center;">Absolute File Path</h1>
+         <h1>Family Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\Family.jpg" alt="Family" style="width: 150px;">
+         <h1>GrandFather Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\grandfather\GrandFather.jpg" alt="GrandFather" style="width: 150px;">
+         <h1>Father Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\grandfather\father\Father.jpg" alt="Father" style="width: 150px;">
+         <h1>Your Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\grandfather\father\your\Your.jpg" alt="Your" style="width: 150px;">
+         <h1>Child Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\grandfather\father\your\child\Child.jpg" alt="Child" style="width: 150px;">
+         <h1>Grand Child Image</h1>
+         <img src="C:\VisualStudioCode_Setup\WebDevelopment_M32\html\filepath\family\grandfather\father\your\child\grandchild\GrandChild.jpg" alt="GrandChild" style="width: 150px;">   
+    </div>
+    <!-- relative path container -->
+    <div style="width: 50%;height: 2000px;float: left;background-color:blueviolet;">
+        <h1 style="text-align: center;">Relative File Path</h1>
+        <h1>Family Image</h1>
+        <img src="../../../Family.jpg" alt="" style="width: 150px;">
+        <h1>GrandFather Image</h1>
+        <img src="../../GrandFather.jpg" alt="" style="width: 150px;">
+        <h1>Father Image</h1>
+        <img src="../Father.jpg" alt="" style="width: 150px;">
+        <h1>Your Image</h1>
+        <img src="./Your.jpg" alt="" style="width: 150px;">
+        <h1>Child Image</h1>
+        <img src="./child/Child.jpg" alt="" style="width: 150px;">
+        <h1>Grand Child Image</h1>
+        <img src="./child/grandchild/GrandChild.jpg" alt="" style="width: 150px;">
+    </div>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AttributesInForms</title>
+</head>
+<body>
+    <!-- Without form tag we can't login our data -->
+    <form action="https://en.wikipedia.org/" target="_blank">
+        <label for="">Username</label>
+        <input type="text">
+        <br><br>
+        <label for="">Password</label>
+        <input type="password">
+        <br><br>
+
+        <!-- Single input by default,radio -->
+         <!-- to group the inputs to accept single input -->
+        <label for="">Gender</label>
+        <input type="radio" name="Gender">Male
+        <input type="radio" name="Gender">female
+        <input type="radio" name="Gender">Transgender
+        <input type="radio" name="Gender">Others
+        <br><br>
+
+        <!-- Multiple input by default,checkbox -->
+        <label for="">Skills</label>
+        <input type="checkbox" name="Skills">HTML
+        <input type="checkbox" name="Skills">CSS
+        <input type="checkbox" name="Skills">JS
+        <input type="checkbox" name="Skills">REACT JS
+        <br><br>
+        
+        <!-- Submit Connect with Action -->
+        <input type="submit" value="Login">
+
+        <!-- Image Connect with button -->
+        <input type="image" src="../../assets/images/TickSymbol.png" style="width: 20px;">
+        <a href="https://www.instagram.com" target="_blank"><input type="button" value="Signin"></a>
+
+        <input type="reset" value="Cancel">
+
+    </form>
+
+    <form action="">
+
+        <!-- name -For understanding of backend developers-->
+         <!-- id-For understanding of frontend developers -->
+        <label for="username_inputbox">Username</label>
+        <input type="text" name="Username" id="username_inputbox" >
+        <br><br>
+        <label for="password_inputbox">Password</label>
+        <input type="password" name="Password" id="password_inputbox">
+        <br><br>
+
+        <!-- placeholder -->
+         <!-- To provide watermark -->
+        <input type="text" name="Username" id="username_inputbox" placeholder="Username" >
+        <br><br>
+        <input type="password" name="Password" id="password_inputbox" placeholder="Password">
+        <br><br>
+
+        <!-- required -To make any input field mandatory
+         autofocus-To make the input box focused 
+         sup -To add * in superscript, to make field mandatory-->
+        <input type="text" name="Username" id="username_inputbox" placeholder="Username" required autofocus><sup style="color: red;">*</sup>
+        <br><br>
+        <input type="password" name="Password" id="password_inputbox" placeholder="Password" required><sup style="color: red;">*</sup>
+        <br><br>
+
+        <!-- readonly -Just we can read ,we cant make any changes-->
+        <input type="number" name="Aadhar Number" id="aadhar_number_inputbox" placeholder="Aadhar Number" value="686066103594" readonly>
+        <br><br>
+        <input type="text" name="PanCard Number" id="pancard_number_inputbox" placeholder="PanCard Number" value="APJUI57SIN" readonly>
+        <br><br>
+
+        <!-- Minlength and Maxlength  -->
+         <!-- To control the length of the input -->
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+        <input type="text" name=" OTP " id="" style="width: 7px;" minlength="1" maxlength="1">
+
+        <!-- Disabled-To make any input field not to work -->
+        <input type="button" value="ValidateOtp" disabled>
+
+        <!-- Min,max -->
+        <!-- to control the range of the input -->
+         <input type="number" name="Age" id="age_inputbox" placeholder="IAS Eligibilty Age" min="21" max="32" style="width: 25%;">
+         <br><br>
+        <input type="date" name="Date" id="date_picker" min="2025-02-18" max="2025-02-25" required>
+        <br><br>
+        <input type="time" name="Time" id="time_picker" min="06:00" max="18:00">
+        <br><br>
+
+        <input type="submit" value="Login">
+        <input type="reset" value="Cancel">
+
+    </form>
+
+    
+</body>
+</html>

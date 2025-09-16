@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marquee</title>
+</head>
+<body>
+    
+    <!-- behaviour : scroll,alternate,slide -->
+    <!-- direction : left,right,up ,down -->
+    <!-- scroll amount : scrolling speed -->
+    <!-- loop : attribute with values (not boolean) -->
+
+    <marquee style="width: 50%;font-size: 50px";behavior="scroll" direction="left">
+        Scrolling Content
+    </marquee>
+
+    <marquee style="width: 50%;" behavior="scroll" direction="down">
+        <p style="font-size: 20px;">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Dolor, beatae! Dolorum placeat aliquid voluptatem? 
+            Laudantium sunt, quas, quis, quo adipisci voluptas quod
+            numquam sit hic dolore consequatur consequuntur esse asperiores?
+        </p>
+    </marquee>
+
+    <marquee behavior="alternate" direction="right" scrollamount="50" loop="10">
+        <img src="../../assets/images/BatmanImage.gif" alt="BatmanImage">
+    </marquee>
+
+    <marquee behavior="slide" direction="right" scrollamount="50" loop="10">
+        <img src="../../assets/images/FlyingBirdImage.gif" alt="FlyingBirdImage">
+    </marquee>
+
+</body>
+</html>
